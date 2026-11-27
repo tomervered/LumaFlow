@@ -1,0 +1,22 @@
+# Recorded source history
+- 21ecf75 (2026-11-13) Load native presets on selection and expose scene targets
+- 834478a (2026-11-13) Align native layouts across resizing and high DPI
+- 8be73ec (2026-11-13) Use Windows 95 native controls and organize desktop editors
+- a14698f (2026-11-13) Strengthen idle measurement duration and remove duplicate legacy shortcut on setup
+- b79bda2 (2026-11-13) Add native Windows desktop, demand-driven idle scheduling and leaner rendering
+- 8ce63eb (2026-11-13) Record user confirmation of physical per-band audio response
+- 8a06c6a (2026-11-13) Record successful preview restart and live per-band capture
+- b066201 (2026-11-13) Validate release recovery and physical controls; add tunable per-band audio response
+- 190cd2c (2026-11-13) Refactor control boundaries and harden preview release workflow
+- 0cf0a26 (2026-10-25) Use actual GPU core sensor for Overview temperature tile
+- 111b9cd (2026-10-25) Add independent component and GPU temperature graphs with saved toggles
+- 9f8bfcd (2026-10-25) Use grouped Cooling fan dropdown and compact editor protection note
+- be4ca2b (2026-10-25) Remove requested Overview and Lighting explanatory text
+- 9f122f1 (2026-10-25) Use 15 percent CPU floor and allow other fans to stop
+- 60876a8 (2026-10-25) Slim Overview, RAM capacity, header theme toggle and per-fan control modes
+- 711f9e6 (2026-10-25) Compact Overview, grouped connected fans, and shared fan roles
+- f3079f8 (2026-10-25) Add per-header RPM cards, feedback controller and zero-output safeguards
+- 29c7a28 (2026-10-25) Add persistent Overview theme selector under existing CSP
+- c3189fd (2026-10-25) Include Classic assets in prepared full package
+- f09f9f8 (2026-10-25) Add Windows Classic interface, pixel icons and verified modern rollback
+- bdadcf5 (2026-10-25) Preserve pre-retro source and exact installed 1.3.3 recovery files

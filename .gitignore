@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+**/node_modules/
+.build-stage/
+*-result.txt
+*.log
+**/.scratch*/
+diagnostics-session.json
+LumaFlow-Windows-x64.zip*
+
+# Built binary (66 MB) ships as a release asset instead
+app/LumaFlow.exe

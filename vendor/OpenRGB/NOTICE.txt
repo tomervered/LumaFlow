@@ -1,0 +1,7 @@
+OpenRGB device-driver source snapshot
+Upstream: https://github.com/CalcProgrammer1/OpenRGB
+License: GPL-2.0-or-later
+ASUS drivers: Martin Hartl (inlart), rytypete and contributors
+Logitech drivers: Chris M (Dr_No), TheRogueZeta and contributors
+The native C# ports in src/NativeRgb are modified derivatives.
+Changes: C# HID transport, bounded reads and validated replies, per-LED overlays, no SDK or network dependency, no persistent flash-commit commands.

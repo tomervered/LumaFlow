@@ -1,0 +1,40 @@
+name: Verify and package
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-dotnet@67a3573c9a986a3f9c594539f4ab511d57bb3ce9 # v4
+        with:
+          global-json-file: global.json
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '24'
+      - name: Install pinned package manager
+        run: npm install --global pnpm@11.25.0
+      - name: Build package
+        run: ./Build.ps1
+      - name: Engine and actuator fixtures
+        run: dotnet run --project tests/LumaFlow.Tests.csproj -c Release
+      - name: Browser-controller fixtures
+        run: node tests/ClientCore.mjs
+      - name: Overview fan fixtures
+        run: node tests/OverviewFans.cjs
+      - name: Hardware-disabled API checks
+        run: ./tests/Refactor-Api.ps1
+      - name: Package
+        run: ./Package.ps1 -Destination ./LumaFlow-Windows-x64.zip
+      - name: Extracted release recovery and failure checks
+        run: ./tests/Release-Smoke.ps1 -Archive ./LumaFlow-Windows-x64.zip
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: LumaFlow-Windows-x64
+          path: |
+            LumaFlow-Windows-x64.zip
+            LumaFlow-Windows-x64.zip.sha256

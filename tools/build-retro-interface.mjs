@@ -1,0 +1,15 @@
+import {themeScript,themeBaseCss,scopedClassic,themeInit} from './theme-assets.mjs';
+import {decorateClassic} from './retro-icons.mjs';
+import {transform} from 'esbuild';
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const baseline=path.join(root,'recovery/installed-1.3.3/wwwroot');
+const destination=process.argv[2]?path.resolve(process.argv[2]):path.join(root,'app/wwwroot');
+await mkdir(destination,{recursive:true});
+const css=await transform((await readFile(path.join(baseline,'ui.css'),'utf8'))+'\n'+themeBaseCss+scopedClassic(await readFile(path.join(root,'src/wwwroot/retro.css'),'utf8')),{loader:'css',minify:true,target:'es2022',legalComments:'none',supported:{nesting:false}});
+let html=decorateClassic(await readFile(path.join(baseline,'index.html'),'utf8'));
+html=html.replaceAll('/ui.css?v=1.3.3&r=1.3.3','/ui.css?v=1.3.3&r=themes-2').replaceAll('/ui.js?v=1.3.3&r=1.3.3','/ui.js?v=1.3.3&r=themes-2');
+await Promise.all([writeFile(path.join(destination,'theme-init.js'),themeInit),writeFile(path.join(destination,'index.html'),html),writeFile(path.join(destination,'ui.css'),css.code),writeFile(path.join(destination,'ui.js'),(await readFile(path.join(baseline,'ui.js'),'utf8'))+'\n'+(await transform(themeScript,{loader:'js',minify:true,target:'es2022'})).code),...['icon.svg','manifest.json'].map(async f=>writeFile(path.join(destination,f),await readFile(path.join(baseline,f))))]);
+console.log('Theme interface built; hardware control script retained with appearance-only selector appended.');

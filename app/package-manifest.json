@@ -1,0 +1,35 @@
+﻿{
+    "files":  [
+                  {
+                      "sha256":  "9c31b4624ad19b7be358c3c3d0622365036dcb5d1885d696899a1e5f5e0e4c37",
+                      "path":  "LumaFlow.exe"
+                  },
+                  {
+                      "sha256":  "2ec8213288e6591280aa01f077804701444f24cf438b6910e906af3771b8e1b8",
+                      "path":  "wwwroot/icon.svg"
+                  },
+                  {
+                      "sha256":  "48208b95d0e872edd86be8dedafd6ceee109790c7fe29c9dcedb78e6153390de",
+                      "path":  "wwwroot/index.html"
+                  },
+                  {
+                      "sha256":  "dfe2cdef54f1ea408cadc178b1763f9a214c402fac24b7edda08a1ac061baeaf",
+                      "path":  "wwwroot/manifest.json"
+                  },
+                  {
+                      "sha256":  "1c3d51a3040de4bf1d24510dfc5cd888b40f7fb0374d7bd992c1febd16a15a07",
+                      "path":  "wwwroot/theme-init.js"
+                  },
+                  {
+                      "sha256":  "c503ff1f41bfc38828ed5ee6dbaaa480375fd3aa22b813c64fd6aa68d2aaeb2a",
+                      "path":  "wwwroot/ui.css"
+                  },
+                  {
+                      "sha256":  "af3a4d5bcf92b62d353a89d1fb92facafd882b60a343c2433563e65abf1d7c1b",
+                      "path":  "wwwroot/ui.js"
+                  }
+              ],
+    "platform":  "win-x64",
+    "schema":  1,
+    "version":  "1.7.0-preview.4"
+}

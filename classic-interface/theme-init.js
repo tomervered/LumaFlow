@@ -1,0 +1,1 @@
+try{document.documentElement.dataset.theme=localStorage.getItem('lumaflow-theme')==='modern'?'modern':'classic'}catch{document.documentElement.dataset.theme='classic'}

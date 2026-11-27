@@ -1,0 +1,23 @@
+/* Compact Windows-style surfaces; native HTML controls, no downloaded UI framework. */
+html[data-theme=modern]{color-scheme:light;--bg:#f3f3f3;--panel:#fff;--border:#d1d1d1;--text:#202020;--muted:#595959;--purple:#0067c0;--teal:#087e79;--pink:#8b4772}
+html[data-theme=modern] body{font-family:"Segoe UI",system-ui,sans-serif;font-size:13px;background:var(--bg);color:var(--text)}
+html[data-theme=modern] :is(.panel,.workspace-fold,.device-card,.stat,.fan-card,.fold-body .panel){background:#fff;border:1px solid var(--border);border-radius:4px;box-shadow:none}
+html[data-theme=modern] :is(.sidebar,header,.topbar){background:#fafafa;border-color:var(--border);backdrop-filter:none}
+html[data-theme=modern] :is(button,input,select,textarea){border-radius:3px;box-shadow:none;font-family:inherit}
+html[data-theme=modern] :is(input,select,textarea){background:#fff;color:#202020;border:1px solid #929292;accent-color:#0067c0}
+html[data-theme=modern] :is(.secondary,.text-button){background:#fff;color:#202020;border:1px solid #b3b3b3}
+html[data-theme=modern] :is(.primary,nav button.active){background:#0067c0;color:#fff;border-color:#0067c0;box-shadow:none}
+html[data-theme=modern] .secondary:hover{background:#e9e9e9}
+html[data-theme=modern] .primary:hover{background:#005aab}
+html[data-theme=modern] :is(.fold-icon,.device-glyph,.stat-icon,.brand-icon,.machine-icon){background:transparent;color:#0067c0;border-radius:0;box-shadow:none}
+html[data-theme=modern] :is(.workspace-fold>summary,.panel){padding:14px 16px}
+html[data-theme=modern] h2{font-size:15px;letter-spacing:normal}
+html[data-theme=modern] h3{font-size:13px;letter-spacing:normal}
+html[data-theme=modern] .stat-value{font-size:28px;font-weight:600}
+html[data-theme=modern] :is(.pill,.local-tag){background:#f0f0f0;color:#404040;border:1px solid #d1d1d1;border-radius:3px}
+html[data-theme=modern] :is(th,td){border-color:#e1e1e1;color:#202020}
+html[data-theme=modern] th{background:#eee}
+html[data-theme=modern] *{text-shadow:none;transition:none!important}
+html[data-theme=modern] .meter{background:#e5e5e5}
+html[data-theme=modern] .meter i{background:#0067c0}
+html[data-theme=modern] .bottom-nav{background:#fafafa;backdrop-filter:none}

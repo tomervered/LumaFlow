@@ -1,0 +1,18 @@
+{
+  "project": "LumaFlow",
+  "platform": "win-x64",
+  "branch": "performance-native-desktop",
+  "prepared": "2026-11-16",
+  "version": "1.7.0-preview.4",
+  "sourceCommit": "21ecf75ec8279064a156f5da63a0b70c1baf480a",
+  "verification": {
+    "physical": "owner confirmed response on 2026-11-13; no new hardware test",
+    "httpFixtures": "passed 2026-11-16",
+    "browserFixtures": "passed 2026-11-16",
+    "nativeLayout": "previous preview.4 checks; not rerun for handoff",
+    "engineChecks": 383
+  },
+  "containsRunnableBuild": true,
+  "privateRuntimeProfilesIncluded": false,
+  "containsSource": true
+}

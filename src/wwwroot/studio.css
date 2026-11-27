@@ -1,0 +1,138 @@
+.studio-toolbar,
+.studio-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.studio-toolbar select {
+  flex: 1;
+  min-width: 160px;
+}
+.mapped-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(280px, 1fr);
+  gap: 20px;
+}
+.mapped-workspace .panel {
+  min-width: 0;
+}
+.studio-canvas {
+  width: 100%;
+  aspect-ratio: 1;
+  display: block;
+  background: #12131d;
+  border: 1px solid #373243;
+  border-radius: 12px;
+  touch-action: none;
+  margin: 18px 0;
+}
+.studio-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 16px 0;
+}
+.studio-form label {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: #aaa2bc;
+}
+.studio-form input,
+.studio-form select,
+.studio-toolbar input,
+.studio-toolbar select {
+  width: 100%;
+  min-width: 0;
+  background: #191923;
+  border: 1px solid #3a3447;
+  border-radius: 7px;
+  padding: 9px;
+  color: #eee;
+}
+.studio-form input[type=checkbox] {
+  width: auto;
+  align-self: flex-start;
+}
+.studio-form input[type=color] {
+  height: 38px;
+  padding: 3px;
+}
+.studio-form .span-two {
+  grid-column: 1/-1;
+}
+.studio-editor details {
+  border-top: 1px solid #36303f;
+  padding-top: 15px;
+  margin-top: 15px;
+}
+.studio-editor summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.studio-note {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #aaa2bc;
+}
+.studio-status {
+  min-height: 20px;
+  color: #b9a8f7;
+  font-size: 12px;
+}
+.studio-editor h3 {
+  margin-top: 20px;
+}
+.studio-actions button {
+  font-size: 12px;
+}
+.studio-layers {
+  margin-top: 20px;
+}
+@media (max-width: 1000px) {
+  .mapped-workspace {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 650px) {
+  .studio-form {
+    gap: 10px;
+  }
+  .studio-actions {
+    gap: 7px;
+  }
+  .studio-actions button {
+    padding: 10px;
+  }
+  .studio-canvas {
+    aspect-ratio: 1;
+  }
+}
+.header-count-editor {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px;
+  margin: 16px 0;
+}
+.header-count-editor input {
+  width: 100%;
+  margin: 6px 0;
+}
+.header-count-editor button {
+  margin-top: 10px;
+}
+.header-count-editor input {
+  background: #191923;
+  border: 1px solid #3a3447;
+  border-radius: 7px;
+  padding: 9px;
+  color: #eee;
+}
+.header-count-editor label {
+  font-size: 12px;
+  color: #aaa2bc;
+}
